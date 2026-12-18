@@ -1,16 +1,34 @@
-## Hi there 👋
+### Hi, I'm Bastian 👋
 
-<!--
-**BastianSandovalR/BastianSandovalR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student (final year) at **Universidad Técnica Federico Santa María** — Concepción, Chile.
+I'm into **full-cycle data science and backend**: train, deploy and monitor models, and build the APIs around them.
 
-Here are some ideas to get you started:
+- 🌱 Currently learning **Ruby on Rails**.
+- 🧠 Interested in graph data science (Neo4j), GraphRAG, MLOps and making models smaller and faster.
+- 🏠 Self-hosting my own stuff on a home server (Docker, Cloudflare Tunnel) at [atay.cl](https://atay.cl).
+- 🎓 Graduating Dec 2026 · open to remote and international opportunities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### Stack
+
+- **Data & ML** · Python · scikit-learn · pandas · DuckDB
+- **Backend** · FastAPI · Django · PostgreSQL / PostGIS · SQLite
+- **Graphs** · Neo4j (Graph Data Science certified)
+- **Infra** · Docker · Podman · Linux · AWS · Oracle Cloud · Cloudflare
+- **Learning** · Ruby · Ruby on Rails
+
+---
+
+#### Featured
+
+| Project | What it is |
+|---|---|
+| [**fraud-detection-system**](https://github.com/BastianSandovalR/fraud-detection-system) | Fraud detection pipeline on tabular data: feature engineering, model training and evaluation. |
+| [**personal-site**](https://github.com/BastianSandovalR/personal-site) | My personal index — plain HTML, no CSS, no JS, served by a tiny FastAPI backend. |
+
+---
+
+#### Contact
+
+📫 bastiansandoval762@gmail.com · 🌐 [atay.cl](https://atay.cl)
